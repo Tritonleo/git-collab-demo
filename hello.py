@@ -1,5 +1,5 @@
 def greet(name):
-    print("Hello, " + name)
+    print("Hello, " + name + "! Welcome to git-collab-demo.")
 
 
 if __name__ == "__main__":
